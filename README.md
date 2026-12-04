@@ -1,14 +1,12 @@
-## Hi there 👋🏽
+## Hi!
 
-I'm Jarrod, a field biologist, systems ecologist, data scientist, and interdisciplinary researcher. My main area of research is microbial ecology.
+Ok, so this is a collection of bioinformatic workflow websites I have created for different projects. Basically, each is a step-by-step, annotated workflow that covers everything from QC and primer trimming to diversity analyses and visualizations. There also are sections linking to raw data and associated publications. Essentially the data and code backend of the project. 
 
-A few little details about me. 
+Bioinformatics is a messy thing. There are many ingredients and many tools. My original motivation with these sites was just to document what I was doing and how I was doing it. I like the HTML/JS format for the interactive functionality over something like PDF. I eventually just started making sites and linking them to publications. About as transparent as I could get :)
 
-- 👯 I’m looking to **collaborate** on **field** and/or **bioinformatic** projects. I have a broad range of interests, experiences, and expertise. 
-- 💬 Ask me about how I can help you with your project. 
-- 📫 How to reach me: jarrod.omega633@slmail.me. Yes this is an email alias because I do not like spam (unless of course it's musubi).
+Made using a combination of R, Python, many external tools, R Markdown, and a technical publishing platform like [Quarto](https://quarto.org) or [Distill](https://rstudio.github.io/distill/). There are also repos with presentation slide shows I made using similar approaches. 
+
 - ⚡ Fun fact: Did you know that agave and asparagus are in the same family? When I first learned this it kind of tripped me out. 
-
 
 ### 🏢 Reproducible Bioinformatic Workflows
 
